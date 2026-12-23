@@ -13,6 +13,8 @@ I build AI tools that ship - small, practical things that solve real growth and 
 
 ## Currently
 
-Adding projects here as they ship.
+- [icloud-readonly-mcp](https://github.com/robspitz/icloud-readonly-mcp) - a read-only MCP server for iCloud Mail and Calendar, hardened so write tools are removed in code and reading mail never marks it read.
+
+Adding more projects here as they ship.
 
 More about me and my work: [robspitz.com](https://robspitz.com)
