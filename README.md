@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Rob Spitz
 
-<!--
-**robspitz/robspitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Growth & marketing leader specialising in product launches and go-to-market.
 
-Here are some ideas to get you started:
+I build AI tools that ship - small, practical things that solve real growth and marketing problems, rather than demos that never leave the laptop.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Product launches and go-to-market strategy
+- Growth experiments across acquisition, activation and retention
+- AI-assisted building - automations, dashboards and tools for marketing teams
+- Budgets spent on ROI, not vanity metrics
+
+## Currently
+
+Adding projects here as they ship.
+
+More about me and my work: [robspitz.com](https://robspitz.com)
