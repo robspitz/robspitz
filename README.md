@@ -45,6 +45,22 @@ I'm a marketer from Manchester with 9 years across fintech, Web3 and AI. I take 
 4. **Measure what actually matters.** TVL, active wallets, retention, cost per retained user.
 5. **Keep them after the hype.** Consistent content, community programmes and events.
 
+## Rob Spitz Labs
+
+Small tools I've built to make growth decisions less hand-wavy. Together they cover the loop: launch it, find where it leaks, decide what's worth testing.
+
+- [Growth Leak](https://github.com/robspitz/conversion-opportunity-map) - funnel diagnosis as leaking pipes, ranked by money against your own targets ([live](https://growthleak.robspitz.com))
+- [Worth It](https://github.com/robspitz/worth-it-growth-experiment-planner) - growth experiment ROI planner: should you run that test? ([live](https://worthit.robspitz.com))
+- [Launch Countdown](https://github.com/robspitz/launchcountdown-simulator) - launch checklist planner and simulation game ([live](https://launch.robspitz.com))
+
+## Things I've built
+
+- [RealFi Website](https://github.com/robspitz/realfi-website) - the marketing site I owned and built as Head of Marketing, testnet to mainnet
+- [Rob Spitz Story](https://github.com/robspitz/rob-spitz-story-site) - the code behind robspitz.com, bilingual EN/ES
+- [Hebrew Espanol Word Bridge](https://github.com/robspitz/hebrew-espanol-word-bridge) - learn Hebrew through Spanish, with spaced repetition ([live demo](https://hebrew-espanol-word-bridge.lovable.app))
+- [iCloud Read-Only MCP](https://github.com/robspitz/icloud-readonly-mcp) - read-only iCloud Mail, Calendar and Contacts for AI assistants, write tools removed in code
+- [Search Console Diagnostics MCP](https://github.com/robspitz/search-console-diagnostics-mcp) - read-only Google Search Console diagnostics: striking distance, decay, CTR and cannibalisation
+
 ## Writing
 
 - [Why most Web3 launches fade in 30 days](https://robspitz.com/thinking/why-launches-fade)
