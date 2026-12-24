@@ -22,7 +22,7 @@ I'm a marketer from Manchester with 9 years across fintech, Web3 and AI. I take 
 
 ## Rob Spitz Labs
 
-Small tools I've built to make growth decisions less hand-wavy. Together they cover the loop: launch it, find where it leaks, decide what's worth testing.
+Small tools I've built to make growth decisions less guesswork. Together they cover the loop: launch it, find where it leaks, decide what's worth testing.
 
 | [Growth Leak](https://growthleak.robspitz.com) | [Worth It](https://worthit.robspitz.com) | [Launch Countdown](https://launch.robspitz.com) |
 |---|---|---|
@@ -42,7 +42,7 @@ Small tools I've built to make growth decisions less hand-wavy. Together they co
 ## Case studies
 
 - [Making real-world-asset stablecoins make sense to everyone](https://robspitz.com/work/realfi-website): I designed and built realfi.co with Lovable, Claude and Gemini
-- [From testnet to $5.6M deposited in month one](https://robspitz.com/work/realfi-launch)
+- [From testnet to $5.6M deposited in month one (December 2026)](https://robspitz.com/work/realfi-launch)
 - [150k+ community peak and an $18M token launch](https://robspitz.com/work/amulet)
 - [First zkNFT collection on Aleo: 3x engagement, 5x Aleo staked](https://robspitz.com/work/pondo)
 
