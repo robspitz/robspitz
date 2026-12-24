@@ -13,37 +13,12 @@ I'm a marketer from Manchester with 9 years across fintech, Web3 and AI. I take 
 | Result | Where |
 | --- | --- |
 | **$5.6M** deposited in month one ([evidence](https://tokenterminal.com/explorer/projects/realfi)) | RealFi |
-| **3,000+** testnet users before launch | RealFi |
+| **3,000+** testnet users before launch ([evidence](https://robspitz.com/work/realfi-launch#media)) | RealFi |
 | **150k+** community built from zero (2024 peak) | Amulet |
 | **86%** testnet-to-mainnet conversion | Amulet |
 | **$30M+** raised in 12 hours ([evidence](https://www.crowdfundinsider.com/2018/02/128518-hero-token-ico-says-30-million-raised-12-hours/)) | Hero / Raise |
 | **10x** revenue in 3 months | Swyg |
 | **12+** person marketing team led | Amulet |
-
-## Career
-
-- **RealFi**, Head of Marketing (Apr 2026 – present)
-- **KOLZ**, Social Media Director (Oct 2024 – Mar 2026, part-time)
-- **Pondo Protocol**, Head of Marketing (Oct 2024 – Jan 2026)
-- **Amulet / Metarisk**, Marketing Lead (Nov 2021 – Oct 2024)
-- **Swyg**, Marketing Lead (Jan 2021 – Dec 2021)
-- **Hero / Raise**, Marketing and Operations Lead (2018 – Mar 2020)
-- **Globatalent**, PR, Content & Community Manager (Nov 2017 – Mar 2021)
-
-## Case studies
-
-- [Making real-world-asset stablecoins make sense to everyone](https://robspitz.com/work/realfi-website): I designed and built realfi.co with Lovable, Claude and Gemini
-- [From testnet to $5.6M deposited in month one](https://robspitz.com/work/realfi-launch)
-- [150k+ community peak and an $18M token launch](https://robspitz.com/work/amulet)
-- [First zkNFT collection on Aleo: 3x engagement, 5x Aleo staked](https://robspitz.com/work/pondo)
-
-## How I run marketing
-
-1. **Story before noise.** Nail the narrative before a single post goes out.
-2. **Build the crowd before launch day.** Testnets, quests and ambassador programmes.
-3. **Borrow trust, not just reach.** Partners and creators who fit the product.
-4. **Measure what actually matters.** TVL, active wallets, retention, cost per retained user.
-5. **Keep them after the hype.** Consistent content, community programmes and events.
 
 ## Rob Spitz Labs
 
@@ -52,6 +27,20 @@ Small tools I've built to make growth decisions less hand-wavy. Together they co
 - [Growth Leak](https://github.com/robspitz/conversion-opportunity-map) - funnel diagnosis as leaking pipes, ranked by money against your own targets ([live](https://growthleak.robspitz.com))
 - [Worth It](https://github.com/robspitz/worth-it-growth-experiment-planner) - growth experiment ROI planner: should you run that test? ([live](https://worthit.robspitz.com))
 - [Launch Countdown](https://github.com/robspitz/launchcountdown-simulator) - launch checklist planner and simulation game ([live](https://launch.robspitz.com))
+
+## Career
+
+- **RealFi**, Head of Marketing (Apr 2026 - present)
+- **Pondo Protocol**, Head of Marketing (Oct 2024 - Jan 2026), with **KOLZ** part-time
+- **Amulet / Metarisk**, Marketing Lead (Nov 2021 - Oct 2024)
+- Earlier: Swyg, Hero / Raise, Globatalent (2017 - 2021). Full history on [robspitz.com](https://robspitz.com).
+
+## Case studies
+
+- [Making real-world-asset stablecoins make sense to everyone](https://robspitz.com/work/realfi-website): I designed and built realfi.co with Lovable, Claude and Gemini
+- [From testnet to $5.6M deposited in month one](https://robspitz.com/work/realfi-launch)
+- [150k+ community peak and an $18M token launch](https://robspitz.com/work/amulet)
+- [First zkNFT collection on Aleo: 3x engagement, 5x Aleo staked](https://robspitz.com/work/pondo)
 
 ## Things I've built
 
