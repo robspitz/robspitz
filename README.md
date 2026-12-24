@@ -24,7 +24,11 @@ I'm a marketer from Manchester with 9 years across fintech, Web3 and AI. I take 
 
 Small tools I've built to make growth decisions less hand-wavy. Together they cover the loop: launch it, find where it leaks, decide what's worth testing.
 
-- [Growth Leak](https://github.com/robspitz/conversion-opportunity-map) - funnel diagnosis as leaking pipes, ranked by money against your own targets ([live](https://growthleak.robspitz.com))
+| [Growth Leak](https://growthleak.robspitz.com) | [Worth It](https://worthit.robspitz.com) | [Launch Countdown](https://launch.robspitz.com) |
+|---|---|---|
+| [![Growth Leak](https://growthleak.robspitz.com/__l5e/og-image/RhystT80vxk2K0fS18-ejp1oZUD5sw0Vm5d6rq0Nv4w/lovp_0ap9d34r4s82htens68snr432j/12576c5e8f82d59e43fc035b23d8f6f9_1798114179961.png)](https://growthleak.robspitz.com) | [![Worth It](https://worthit.robspitz.com/__l5e/og-image/KRpEHwexcLiidaKkfvmwiIUZ6VmqwR52vdYi58iqW-E/lovp_33mty9vgyw8mc9261kkcdxnyx1/7e4cc669048fa1ded0da6508fd19a174_1798117707037.png)](https://worthit.robspitz.com) | [![Launch Countdown](https://launch.robspitz.com/__l5e/assets-v1/5dafa31a-2e1f-4369-9a38-070e7a44ab5a/launch-countdown-og.png)](https://launch.robspitz.com) |
+
+- [Growth Leak](https://github.com/robspitz/growth-leak) - funnel diagnosis as leaking pipes, ranked by money against your own targets ([live](https://growthleak.robspitz.com))
 - [Worth It](https://github.com/robspitz/worth-it-growth-experiment-planner) - growth experiment ROI planner: should you run that test? ([live](https://worthit.robspitz.com))
 - [Launch Countdown](https://github.com/robspitz/launchcountdown-simulator) - launch checklist planner and simulation game ([live](https://launch.robspitz.com))
 
