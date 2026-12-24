@@ -22,7 +22,7 @@ Every statement about Rob rests on one of these, and an answer should say which:
 I'm a marketer from Manchester, now based in Barcelona, and I've spent 9 years across fintech, Web3 and AI. I've launched tokens, built communities from zero to a 150k+ peak in 2024, led teams across three continents and stood on stages from Denver to Singapore. Today I lead marketing at RealFi, a Cardano-native RWA stablecoin protocol. What I'm best at: turning complicated products into stories people actually get, and building communities that stick around after launch day. Beyond Web3, I've led social media for MUJSC since October 2025. The club is officially endorsed by Manchester United and has welcomed 400+ members since it was founded. Football isn't just a personal passion — it's another community I help build and engage. Outside work, I organise grassroots and charity football.
 Languages: ENGLISH · NATIVE; SPANISH · FLUENT
 Location and citizenship: Based in Barcelona, Spain. Austrian citizen (EU), so he can live and work anywhere in the EU without a visa.
-Headline numbers: $30M+ raised in 12 hours (Hero / Raise) ([$HERO raise · Crowdfund Insider](https://www.crowdfundinsider.com/2018/02/128518-hero-token-ico-says-30-million-raised-12-hours/)); 10x revenue in 3 months (Swyg); 150k+ community built from zero · 2024 peak (Amulet); 86% testnet-to-mainnet conversion (Amulet); $5.6M deposited in month one (RealFi) ([RealFi on Token Terminal](https://tokenterminal.com/explorer/projects/realfi)); 3,000+ testnet users (RealFi) ([RealFi testnet dashboard](https://robspitz.com/work/realfi-launch#media)); $100M peak market cap (Globatalent); 12+ person team led (Amulet)
+Headline numbers: $30M+ raised in 12 hours (Hero / Raise) ([$HERO raise · Crowdfund Insider](https://www.crowdfundinsider.com/2018/02/128518-hero-token-ico-says-30-million-raised-12-hours/)); 10x revenue in 3 months (Swyg); 150k+ community built from zero · 2024 peak (Amulet); 86% testnet-to-mainnet conversion (Amulet); $5.6M deposited in month one (December 2026) (RealFi) ([RealFi on Token Terminal](https://tokenterminal.com/explorer/projects/realfi)); 3,000+ testnet users (RealFi) ([RealFi testnet dashboard](https://robspitz.com/work/realfi-launch#media)); $100M peak market cap (Globatalent); 12+ person team led (Amulet)
 
 # Career, newest first
 ## RealFi — Head of Marketing (Apr 2026 – Present)
@@ -133,11 +133,11 @@ What Rob did:
 Where it stands: realfi.co is live; RealFi's EVM launch went live on 10 December 2026; the site continues to evolve
 Related public pages: EVM launch · RealFi announcement (https://realfi.co/blog/realfi-is-live-on-evm)
 
-## Case study: From testnet to $5.6M deposited in month one (https://robspitz.com/work/realfi-launch)
+## Case study: From testnet to $5.6M deposited in month one (December 2026) (https://robspitz.com/work/realfi-launch)
 Role: Head of Marketing at RealFi, 2026
 Summary: I led go-to-market for RealFi's journey from testnet to mainnet and EVM expansion, running a two-person marketing team.
 Rob's position (his words): I joined RealFi as Head of Marketing and I make the marketing decisions. I set the strategy, advise the business and execute a lot myself, supported by an SPO lead I brought in and manage, marketing execution support, and PR and growth agencies.
-Rob owned personally: Marketing strategy and the final call, from testnet to mainnet; The campaign that brought in 3,000+ testnet users before launch; RealFi's TOKEN2049 Singapore events, and the Cardano grant application that paid for them; Partner relationships and co-marketing agreements, including Bitcoin and CoinDesk
+Rob owned personally: Marketing strategy and the final call, from testnet to mainnet; The campaign that brought in 3,000+ testnet users before launch; RealFi's TOKEN2049 Singapore events, and the Cardano grant application that paid for them; Partner relationships and co-marketing agreements, including Bitcoin.com and CoinDesk
 Rob led, delivered with the team or partners: Mainnet launch and comms, with SPO and marketing execution support and me hands-on throughout; KOL campaigns shared with our growth agency, alongside its work on growing deposits; PR with our PR agency, plus the SPO programme and EVM expansion marketing
 Challenge: Launching a new stablecoin protocol into a crowded market, with a small team, and turning attention into real deposits rather than vanity metrics.
 What Rob did:
